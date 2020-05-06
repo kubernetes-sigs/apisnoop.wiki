@@ -1,2 +1,2 @@
-#+TITLE: Org Wiki
+#+TITLE: In Org Title
 * Welcome to the apisnoop org wiki!
