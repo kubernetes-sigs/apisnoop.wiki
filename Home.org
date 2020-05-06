@@ -1,0 +1,9 @@
+#+TITLE: And all that jazz
+Welcome to the apisnoop wiki!
+#+begin_src shell
+kubectl get all
+#+end_src
+
+#+RESULTS:
+| NAME               | TYPE      | CLUSTER-IP | EXTERNAL-IP | PORT(S) | AGE   |
+| service/kubernetes | ClusterIP |  10.96.0.1 | <none>      | 443/TCP | 3d16h |
