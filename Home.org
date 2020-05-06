@@ -1,5 +1,6 @@
 #+TITLE: And all that jazz
-Welcome to the apisnoop wiki!
+This is an attempt at inclusion!
+
 #+begin_src shell
 kubectl get all
 #+end_src
